@@ -1,0 +1,2996 @@
+[
+  {
+    "key": "make::progress",
+    "base": "make",
+    "target": "progress",
+    "translation_zh": "取得进展；不断进步"
+  },
+  {
+    "key": "make::sense",
+    "base": "make",
+    "target": "sense",
+    "translation_zh": "讲得通；有道理"
+  },
+  {
+    "key": "make::a decision",
+    "base": "make",
+    "target": "a decision",
+    "translation_zh": "做决定；作出选择"
+  },
+  {
+    "key": "make::a mistake",
+    "base": "make",
+    "target": "a mistake",
+    "translation_zh": "犯错；做错事"
+  },
+  {
+    "key": "make::an effort",
+    "base": "make",
+    "target": "an effort",
+    "translation_zh": "努力；尽力"
+  },
+  {
+    "key": "make::a choice",
+    "base": "make",
+    "target": "a choice",
+    "translation_zh": "在若干选项中作出选择"
+  },
+  {
+    "key": "make::a plan",
+    "base": "make",
+    "target": "a plan",
+    "translation_zh": "事先计划；制定计划"
+  },
+  {
+    "key": "make::a pledge",
+    "base": "make",
+    "target": "a pledge",
+    "translation_zh": "郑重承诺"
+  },
+  {
+    "key": "make::a change",
+    "base": "make",
+    "target": "a change",
+    "translation_zh": "做出改变"
+  },
+  {
+    "key": "make::a difference",
+    "base": "make",
+    "target": "a difference",
+    "translation_zh": "产生影响；起作用"
+  },
+  {
+    "key": "make::a noise",
+    "base": "make",
+    "target": "a noise",
+    "translation_zh": "发出噪音；弄出声响"
+  },
+  {
+    "key": "make::money",
+    "base": "make",
+    "target": "money",
+    "translation_zh": "挣钱；赚钱"
+  },
+  {
+    "key": "make::trouble",
+    "base": "make",
+    "target": "trouble",
+    "translation_zh": "惹麻烦；制造问题"
+  },
+  {
+    "key": "make::an excuse",
+    "base": "make",
+    "target": "an excuse",
+    "translation_zh": "找借口；辩解以推卸责任"
+  },
+  {
+    "key": "make::an attempt",
+    "base": "make",
+    "target": "an attempt",
+    "translation_zh": "尝试；努力去做"
+  },
+  {
+    "key": "make::a call",
+    "base": "make",
+    "target": "a call",
+    "translation_zh": "打电话"
+  },
+  {
+    "key": "make::a deal",
+    "base": "make",
+    "target": "a deal",
+    "translation_zh": "达成协议"
+  },
+  {
+    "key": "make::an arrangement",
+    "base": "make",
+    "target": "an arrangement",
+    "translation_zh": "安排妥当；约好"
+  },
+  {
+    "key": "make::an appointment",
+    "base": "make",
+    "target": "an appointment",
+    "translation_zh": "预约；安排会面"
+  },
+  {
+    "key": "make::the bed",
+    "base": "make",
+    "target": "the bed",
+    "translation_zh": "整理床铺"
+  },
+  {
+    "key": "make::breakfast",
+    "base": "make",
+    "target": "breakfast",
+    "translation_zh": "做早餐"
+  },
+  {
+    "key": "make::a complaint",
+    "base": "make",
+    "target": "a complaint",
+    "translation_zh": "投诉；提出不满"
+  },
+  {
+    "key": "make::a compromise",
+    "base": "make",
+    "target": "a compromise",
+    "translation_zh": "作出妥协；达成折中"
+  },
+  {
+    "key": "make::a confession",
+    "base": "make",
+    "target": "a confession",
+    "translation_zh": "坦白；承认（过错等）"
+  },
+  {
+    "key": "make::contact",
+    "base": "make",
+    "target": "contact",
+    "translation_zh": "取得联系"
+  },
+  {
+    "key": "make::a contribution",
+    "base": "make",
+    "target": "a contribution",
+    "translation_zh": "贡献力量；做出贡献"
+  },
+  {
+    "key": "make::a demand",
+    "base": "make",
+    "target": "a demand",
+    "translation_zh": "强烈要求；坚持索要"
+  },
+  {
+    "key": "make::a fortune",
+    "base": "make",
+    "target": "a fortune",
+    "translation_zh": "发大财；致富"
+  },
+  {
+    "key": "make::friends",
+    "base": "make",
+    "target": "friends",
+    "translation_zh": "交朋友"
+  },
+  {
+    "key": "make::fun of someone",
+    "base": "make",
+    "target": "fun of someone",
+    "translation_zh": "取笑某人；拿某人开玩笑"
+  },
+  {
+    "key": "make::a guess",
+    "base": "make",
+    "target": "a guess",
+    "translation_zh": "猜测；估测"
+  },
+  {
+    "key": "make::improvements",
+    "base": "make",
+    "target": "improvements",
+    "translation_zh": "作出改进；取得改善"
+  },
+  {
+    "key": "make::a list",
+    "base": "make",
+    "target": "a list",
+    "translation_zh": "列清单"
+  },
+  {
+    "key": "make::a living",
+    "base": "make",
+    "target": "a living",
+    "translation_zh": "谋生；维持生计"
+  },
+  {
+    "key": "make::lunch",
+    "base": "make",
+    "target": "lunch",
+    "translation_zh": "做午餐"
+  },
+  {
+    "key": "make::a mark",
+    "base": "make",
+    "target": "a mark",
+    "translation_zh": "留下印记；做标记"
+  },
+  {
+    "key": "make::a meal",
+    "base": "make",
+    "target": "a meal",
+    "translation_zh": "做饭"
+  },
+  {
+    "key": "make::a note",
+    "base": "make",
+    "target": "a note",
+    "translation_zh": "记下；做笔记"
+  },
+  {
+    "key": "make::an offer",
+    "base": "make",
+    "target": "an offer",
+    "translation_zh": "提出报价或条件"
+  },
+  {
+    "key": "make::a payment",
+    "base": "make",
+    "target": "a payment",
+    "translation_zh": "付款；支付欠款"
+  },
+  {
+    "key": "make::peace",
+    "base": "make",
+    "target": "peace",
+    "translation_zh": "讲和；结束冲突"
+  },
+  {
+    "key": "make::a point",
+    "base": "make",
+    "target": "a point",
+    "translation_zh": "阐明论点；把道理说清"
+  },
+  {
+    "key": "make::a prediction",
+    "base": "make",
+    "target": "a prediction",
+    "translation_zh": "预测结果"
+  },
+  {
+    "key": "make::a profit",
+    "base": "make",
+    "target": "a profit",
+    "translation_zh": "盈利；赚取利润"
+  },
+  {
+    "key": "make::a purchase",
+    "base": "make",
+    "target": "a purchase",
+    "translation_zh": "购买东西"
+  },
+  {
+    "key": "take::action",
+    "base": "take",
+    "target": "action",
+    "translation_zh": "采取具体行动"
+  },
+  {
+    "key": "take::time",
+    "base": "take",
+    "target": "time",
+    "translation_zh": "从容不迫；花时间"
+  },
+  {
+    "key": "take::responsibility",
+    "base": "take",
+    "target": "responsibility",
+    "translation_zh": "承担责任"
+  },
+  {
+    "key": "take::care",
+    "base": "take",
+    "target": "care",
+    "translation_zh": "小心；保重；照顾好自己"
+  },
+  {
+    "key": "take::a chance",
+    "base": "take",
+    "target": "a chance",
+    "translation_zh": "冒险一试"
+  },
+  {
+    "key": "take::charge",
+    "base": "take",
+    "target": "charge",
+    "translation_zh": "负责；掌管"
+  },
+  {
+    "key": "take::control",
+    "base": "take",
+    "target": "control",
+    "translation_zh": "掌控；夺取控制权"
+  },
+  {
+    "key": "take::cover",
+    "base": "take",
+    "target": "cover",
+    "translation_zh": "躲避；寻求掩护"
+  },
+  {
+    "key": "take::damage",
+    "base": "take",
+    "target": "damage",
+    "translation_zh": "遭受损害"
+  },
+  {
+    "key": "take::effect",
+    "base": "take",
+    "target": "effect",
+    "translation_zh": "开始生效"
+  },
+  {
+    "key": "take::exercise",
+    "base": "take",
+    "target": "exercise",
+    "translation_zh": "锻炼；做运动"
+  },
+  {
+    "key": "take::notes",
+    "base": "take",
+    "target": "notes",
+    "translation_zh": "记笔记；记录要点"
+  },
+  {
+    "key": "take::offense",
+    "base": "take",
+    "target": "offense",
+    "translation_zh": "觉得受辱；见怪"
+  },
+  {
+    "key": "take::part",
+    "base": "take",
+    "target": "part",
+    "translation_zh": "参加；加入"
+  },
+  {
+    "key": "take::pride",
+    "base": "take",
+    "target": "pride",
+    "translation_zh": "以…为傲；感到自豪"
+  },
+  {
+    "key": "take::a risk",
+    "base": "take",
+    "target": "a risk",
+    "translation_zh": "冒风险；承担风险"
+  },
+  {
+    "key": "take::shape",
+    "base": "take",
+    "target": "shape",
+    "translation_zh": "成形；逐渐成形"
+  },
+  {
+    "key": "take::shelter",
+    "base": "take",
+    "target": "shelter",
+    "translation_zh": "躲避；寻求庇护"
+  },
+  {
+    "key": "take::sides",
+    "base": "take",
+    "target": "sides",
+    "translation_zh": "站队；支持一方"
+  },
+  {
+    "key": "take::a sip",
+    "base": "take",
+    "target": "a sip",
+    "translation_zh": "抿一小口"
+  },
+  {
+    "key": "take::steps",
+    "base": "take",
+    "target": "steps",
+    "translation_zh": "采取步骤；有条不紊地行动"
+  },
+  {
+    "key": "take::a survey",
+    "base": "take",
+    "target": "a survey",
+    "translation_zh": "开展问卷调查"
+  },
+  {
+    "key": "take::a test",
+    "base": "take",
+    "target": "a test",
+    "translation_zh": "参加考试"
+  },
+  {
+    "key": "take::a breath",
+    "base": "take",
+    "target": "a breath",
+    "translation_zh": "喘口气；深呼吸"
+  },
+  {
+    "key": "take::a break",
+    "base": "take",
+    "target": "a break",
+    "translation_zh": "休息一下"
+  },
+  {
+    "key": "take::command",
+    "base": "take",
+    "target": "command",
+    "translation_zh": "统率；指挥（部队等）"
+  },
+  {
+    "key": "take::an exam",
+    "base": "take",
+    "target": "an exam",
+    "translation_zh": "参加考试"
+  },
+  {
+    "key": "take::a holiday",
+    "base": "take",
+    "target": "a holiday",
+    "translation_zh": "去度假"
+  },
+  {
+    "key": "take::an interest",
+    "base": "take",
+    "target": "an interest",
+    "translation_zh": "对…产生兴趣；关心"
+  },
+  {
+    "key": "take::a lead",
+    "base": "take",
+    "target": "a lead",
+    "translation_zh": "领先；带头"
+  },
+  {
+    "key": "take::a look",
+    "base": "take",
+    "target": "a look",
+    "translation_zh": "看一看；瞥一眼"
+  },
+  {
+    "key": "take::medicine",
+    "base": "take",
+    "target": "medicine",
+    "translation_zh": "服药"
+  },
+  {
+    "key": "take::an oath",
+    "base": "take",
+    "target": "an oath",
+    "translation_zh": "宣誓"
+  },
+  {
+    "key": "take::orders",
+    "base": "take",
+    "target": "orders",
+    "translation_zh": "服从命令"
+  },
+  {
+    "key": "take::ownership",
+    "base": "take",
+    "target": "ownership",
+    "translation_zh": "对结果负责；主动担当"
+  },
+  {
+    "key": "take::a pause",
+    "base": "take",
+    "target": "a pause",
+    "translation_zh": "暂停片刻"
+  },
+  {
+    "key": "take::photos",
+    "base": "take",
+    "target": "photos",
+    "translation_zh": "拍照"
+  },
+  {
+    "key": "take::place",
+    "base": "take",
+    "target": "place",
+    "translation_zh": "发生；举行"
+  },
+  {
+    "key": "take::precautions",
+    "base": "take",
+    "target": "precautions",
+    "translation_zh": "采取预防措施"
+  },
+  {
+    "key": "take::turns",
+    "base": "take",
+    "target": "turns",
+    "translation_zh": "轮流"
+  },
+  {
+    "key": "get::access",
+    "base": "get",
+    "target": "access",
+    "translation_zh": "获得进入许可或权限"
+  },
+  {
+    "key": "get::approval",
+    "base": "get",
+    "target": "approval",
+    "translation_zh": "获得批准"
+  },
+  {
+    "key": "get::benefit",
+    "base": "get",
+    "target": "benefit",
+    "translation_zh": "获益；得到好处"
+  },
+  {
+    "key": "get::better",
+    "base": "get",
+    "target": "better",
+    "translation_zh": "康复；好转"
+  },
+  {
+    "key": "get::busy",
+    "base": "get",
+    "target": "busy",
+    "translation_zh": "忙起来"
+  },
+  {
+    "key": "get::coffee",
+    "base": "get",
+    "target": "coffee",
+    "translation_zh": "去端咖啡；买一杯咖啡"
+  },
+  {
+    "key": "get::credit",
+    "base": "get",
+    "target": "credit",
+    "translation_zh": "得到认可；记功"
+  },
+  {
+    "key": "get::drunk",
+    "base": "get",
+    "target": "drunk",
+    "translation_zh": "喝醉"
+  },
+  {
+    "key": "get::experience",
+    "base": "get",
+    "target": "experience",
+    "translation_zh": "积累经验；边做边学"
+  },
+  {
+    "key": "get::fit",
+    "base": "get",
+    "target": "fit",
+    "translation_zh": "保持身材；健身"
+  },
+  {
+    "key": "get::help",
+    "base": "get",
+    "target": "help",
+    "translation_zh": "得到帮助"
+  },
+  {
+    "key": "get::hired",
+    "base": "get",
+    "target": "hired",
+    "translation_zh": "被录用；找到工作"
+  },
+  {
+    "key": "get::home",
+    "base": "get",
+    "target": "home",
+    "translation_zh": "到家"
+  },
+  {
+    "key": "get::an idea",
+    "base": "get",
+    "target": "an idea",
+    "translation_zh": "明白；理解"
+  },
+  {
+    "key": "get::information",
+    "base": "get",
+    "target": "information",
+    "translation_zh": "获取信息"
+  },
+  {
+    "key": "get::involved",
+    "base": "get",
+    "target": "involved",
+    "translation_zh": "参与进去"
+  },
+  {
+    "key": "get::a job",
+    "base": "get",
+    "target": "a job",
+    "translation_zh": "找到工作"
+  },
+  {
+    "key": "get::lost",
+    "base": "get",
+    "target": "lost",
+    "translation_zh": "迷路"
+  },
+  {
+    "key": "get::lucky",
+    "base": "get",
+    "target": "lucky",
+    "translation_zh": "走运"
+  },
+  {
+    "key": "get::mail",
+    "base": "get",
+    "target": "mail",
+    "translation_zh": "收到邮件或信件"
+  },
+  {
+    "key": "get::married",
+    "base": "get",
+    "target": "married",
+    "translation_zh": "结婚"
+  },
+  {
+    "key": "get::the message",
+    "base": "get",
+    "target": "the message",
+    "translation_zh": "领会意思；明白要点"
+  },
+  {
+    "key": "get::organized",
+    "base": "get",
+    "target": "organized",
+    "translation_zh": "变得有条理"
+  },
+  {
+    "key": "get::permission",
+    "base": "get",
+    "target": "permission",
+    "translation_zh": "获准"
+  },
+  {
+    "key": "get::ready",
+    "base": "get",
+    "target": "ready",
+    "translation_zh": "准备好"
+  },
+  {
+    "key": "get::results",
+    "base": "get",
+    "target": "results",
+    "translation_zh": "取得成果"
+  },
+  {
+    "key": "get::revenge",
+    "base": "get",
+    "target": "revenge",
+    "translation_zh": "报复"
+  },
+  {
+    "key": "get::rid",
+    "base": "get",
+    "target": "rid",
+    "translation_zh": "摆脱；除掉（不想要的东西）"
+  },
+  {
+    "key": "get::sick",
+    "base": "get",
+    "target": "sick",
+    "translation_zh": "生病"
+  },
+  {
+    "key": "get::sleep",
+    "base": "get",
+    "target": "sleep",
+    "translation_zh": "入睡"
+  },
+  {
+    "key": "get::started",
+    "base": "get",
+    "target": "started",
+    "translation_zh": "开始"
+  },
+  {
+    "key": "get::stuck",
+    "base": "get",
+    "target": "stuck",
+    "translation_zh": "卡住；陷住"
+  },
+  {
+    "key": "get::support",
+    "base": "get",
+    "target": "support",
+    "translation_zh": "获得支持"
+  },
+  {
+    "key": "get::a ticket",
+    "base": "get",
+    "target": "a ticket",
+    "translation_zh": "弄到票；购票"
+  },
+  {
+    "key": "get::treatment",
+    "base": "get",
+    "target": "treatment",
+    "translation_zh": "接受治疗"
+  },
+  {
+    "key": "get::upset",
+    "base": "get",
+    "target": "upset",
+    "translation_zh": "心烦意乱；难过"
+  },
+  {
+    "key": "get::value",
+    "base": "get",
+    "target": "value",
+    "translation_zh": "获得价值；觉得有用"
+  },
+  {
+    "key": "get::wet",
+    "base": "get",
+    "target": "wet",
+    "translation_zh": "弄湿"
+  },
+  {
+    "key": "get::to work",
+    "base": "get",
+    "target": "to work",
+    "translation_zh": "开始工作；行动起来"
+  },
+  {
+    "key": "give::advice",
+    "base": "give",
+    "target": "advice",
+    "translation_zh": "给建议"
+  },
+  {
+    "key": "give::an answer",
+    "base": "give",
+    "target": "an answer",
+    "translation_zh": "作答；给出答复"
+  },
+  {
+    "key": "give::an apology",
+    "base": "give",
+    "target": "an apology",
+    "translation_zh": "道歉"
+  },
+  {
+    "key": "give::assistance",
+    "base": "give",
+    "target": "assistance",
+    "translation_zh": "提供帮助"
+  },
+  {
+    "key": "give::an award",
+    "base": "give",
+    "target": "an award",
+    "translation_zh": "颁奖"
+  },
+  {
+    "key": "give::a cheer",
+    "base": "give",
+    "target": "a cheer",
+    "translation_zh": "欢呼鼓劲"
+  },
+  {
+    "key": "give::consent",
+    "base": "give",
+    "target": "consent",
+    "translation_zh": "正式同意"
+  },
+  {
+    "key": "give::a cry",
+    "base": "give",
+    "target": "a cry",
+    "translation_zh": "喊叫出声"
+  },
+  {
+    "key": "give::an example",
+    "base": "give",
+    "target": "an example",
+    "translation_zh": "举例说明"
+  },
+  {
+    "key": "give::freedom",
+    "base": "give",
+    "target": "freedom",
+    "translation_zh": "给予自由；解除束缚"
+  },
+  {
+    "key": "give::a grin",
+    "base": "give",
+    "target": "a grin",
+    "translation_zh": "咧嘴笑"
+  },
+  {
+    "key": "give::a guarantee",
+    "base": "give",
+    "target": "a guarantee",
+    "translation_zh": "作出保证"
+  },
+  {
+    "key": "give::a hand",
+    "base": "give",
+    "target": "a hand",
+    "translation_zh": "搭把手；帮忙"
+  },
+  {
+    "key": "give::a headache",
+    "base": "give",
+    "target": "a headache",
+    "translation_zh": "让人头疼；惹人生厌"
+  },
+  {
+    "key": "give::a hint",
+    "base": "give",
+    "target": "a hint",
+    "translation_zh": "暗示；稍作提示"
+  },
+  {
+    "key": "give::hope",
+    "base": "give",
+    "target": "hope",
+    "translation_zh": "给人以希望"
+  },
+  {
+    "key": "give::a hug",
+    "base": "give",
+    "target": "a hug",
+    "translation_zh": "拥抱"
+  },
+  {
+    "key": "give::an impression",
+    "base": "give",
+    "target": "an impression",
+    "translation_zh": "给人留下印象"
+  },
+  {
+    "key": "give::an interview",
+    "base": "give",
+    "target": "an interview",
+    "translation_zh": "接受采访"
+  },
+  {
+    "key": "give::an introduction",
+    "base": "give",
+    "target": "an introduction",
+    "translation_zh": "介绍（某人）"
+  },
+  {
+    "key": "give::a kiss",
+    "base": "give",
+    "target": "a kiss",
+    "translation_zh": "亲吻"
+  },
+  {
+    "key": "give::a lift",
+    "base": "give",
+    "target": "a lift",
+    "translation_zh": "顺便载一程"
+  },
+  {
+    "key": "give::notice",
+    "base": "give",
+    "target": "notice",
+    "translation_zh": "正式通知"
+  },
+  {
+    "key": "give::an opinion",
+    "base": "give",
+    "target": "an opinion",
+    "translation_zh": "发表看法"
+  },
+  {
+    "key": "give::priority",
+    "base": "give",
+    "target": "priority",
+    "translation_zh": "优先考虑"
+  },
+  {
+    "key": "give::proof",
+    "base": "give",
+    "target": "proof",
+    "translation_zh": "拿出证据"
+  },
+  {
+    "key": "give::a reason",
+    "base": "give",
+    "target": "a reason",
+    "translation_zh": "说明理由；辩解"
+  },
+  {
+    "key": "give::a refund",
+    "base": "give",
+    "target": "a refund",
+    "translation_zh": "退款"
+  },
+  {
+    "key": "give::a reminder",
+    "base": "give",
+    "target": "a reminder",
+    "translation_zh": "提醒一下"
+  },
+  {
+    "key": "give::a reply",
+    "base": "give",
+    "target": "a reply",
+    "translation_zh": "回复"
+  },
+  {
+    "key": "give::a report",
+    "base": "give",
+    "target": "a report",
+    "translation_zh": "作汇报"
+  },
+  {
+    "key": "give::respect",
+    "base": "give",
+    "target": "respect",
+    "translation_zh": "表示尊重"
+  },
+  {
+    "key": "give::a response",
+    "base": "give",
+    "target": "a response",
+    "translation_zh": "作出回应"
+  },
+  {
+    "key": "give::a smile",
+    "base": "give",
+    "target": "a smile",
+    "translation_zh": "微笑（示好）"
+  },
+  {
+    "key": "give::a talk",
+    "base": "give",
+    "target": "a talk",
+    "translation_zh": "作演讲；发言"
+  },
+  {
+    "key": "have::a chat",
+    "base": "have",
+    "target": "a chat",
+    "translation_zh": "闲聊"
+  },
+  {
+    "key": "have::a class",
+    "base": "have",
+    "target": "a class",
+    "translation_zh": "上课"
+  },
+  {
+    "key": "have::confidence",
+    "base": "have",
+    "target": "confidence",
+    "translation_zh": "有信心"
+  },
+  {
+    "key": "have::courage",
+    "base": "have",
+    "target": "courage",
+    "translation_zh": "有勇气"
+  },
+  {
+    "key": "have::a duty",
+    "base": "have",
+    "target": "a duty",
+    "translation_zh": "负有责任"
+  },
+  {
+    "key": "have::energy",
+    "base": "have",
+    "target": "energy",
+    "translation_zh": "精力充沛"
+  },
+  {
+    "key": "have::faith",
+    "base": "have",
+    "target": "faith",
+    "translation_zh": "怀有信念；深信"
+  },
+  {
+    "key": "have::a goal",
+    "base": "have",
+    "target": "a goal",
+    "translation_zh": "怀有目标"
+  },
+  {
+    "key": "have::a habit",
+    "base": "have",
+    "target": "a habit",
+    "translation_zh": "养成习惯"
+  },
+  {
+    "key": "have::an impact",
+    "base": "have",
+    "target": "an impact",
+    "translation_zh": "产生影响"
+  },
+  {
+    "key": "have::influence",
+    "base": "have",
+    "target": "influence",
+    "translation_zh": "有影响；能左右他人"
+  },
+  {
+    "key": "have::input",
+    "base": "have",
+    "target": "input",
+    "translation_zh": "发表意见；提供输入"
+  },
+  {
+    "key": "have::an issue",
+    "base": "have",
+    "target": "an issue",
+    "translation_zh": "遇到问题"
+  },
+  {
+    "key": "have::knowledge",
+    "base": "have",
+    "target": "knowledge",
+    "translation_zh": "掌握知识"
+  },
+  {
+    "key": "have::a laugh",
+    "base": "have",
+    "target": "a laugh",
+    "translation_zh": "一起笑；开怀一笑"
+  },
+  {
+    "key": "have::a meeting",
+    "base": "have",
+    "target": "a meeting",
+    "translation_zh": "开会"
+  },
+  {
+    "key": "have::a need",
+    "base": "have",
+    "target": "a need",
+    "translation_zh": "有需要"
+  },
+  {
+    "key": "have::an option",
+    "base": "have",
+    "target": "an option",
+    "translation_zh": "有选择权；保有选项"
+  },
+  {
+    "key": "have::an opportunity",
+    "base": "have",
+    "target": "an opportunity",
+    "translation_zh": "有机会"
+  },
+  {
+    "key": "have::patience",
+    "base": "have",
+    "target": "patience",
+    "translation_zh": "有耐心"
+  },
+  {
+    "key": "have::some practice",
+    "base": "have",
+    "target": "some practice",
+    "translation_zh": "进行一些练习"
+  },
+  {
+    "key": "have::a problem",
+    "base": "have",
+    "target": "a problem",
+    "translation_zh": "遇到麻烦"
+  },
+  {
+    "key": "have::a purpose",
+    "base": "have",
+    "target": "a purpose",
+    "translation_zh": "有目的；有意图"
+  },
+  {
+    "key": "have::a question",
+    "base": "have",
+    "target": "a question",
+    "translation_zh": "提问"
+  },
+  {
+    "key": "have::a relationship",
+    "base": "have",
+    "target": "a relationship",
+    "translation_zh": "有（某种）关系"
+  },
+  {
+    "key": "have::the right",
+    "base": "have",
+    "target": "the right",
+    "translation_zh": "有权；理应"
+  },
+  {
+    "key": "have::a role",
+    "base": "have",
+    "target": "a role",
+    "translation_zh": "扮演角色；发挥作用"
+  },
+  {
+    "key": "have::a shower",
+    "base": "have",
+    "target": "a shower",
+    "translation_zh": "洗淋浴"
+  },
+  {
+    "key": "have::a skill",
+    "base": "have",
+    "target": "a skill",
+    "translation_zh": "具备技能"
+  },
+  {
+    "key": "have::a strategy",
+    "base": "have",
+    "target": "a strategy",
+    "translation_zh": "心中有策；握有策略"
+  },
+  {
+    "key": "have::success",
+    "base": "have",
+    "target": "success",
+    "translation_zh": "获得成功"
+  },
+  {
+    "key": "have::a surprise",
+    "base": "have",
+    "target": "a surprise",
+    "translation_zh": "感到意外"
+  },
+  {
+    "key": "have::a talent",
+    "base": "have",
+    "target": "a talent",
+    "translation_zh": "有天赋"
+  },
+  {
+    "key": "have::taste",
+    "base": "have",
+    "target": "taste",
+    "translation_zh": "有品味；鉴赏力强"
+  },
+  {
+    "key": "have::vision",
+    "base": "have",
+    "target": "vision",
+    "translation_zh": "有远见"
+  },
+  {
+    "key": "keep::a promise",
+    "base": "keep",
+    "target": "a promise",
+    "translation_zh": "信守承诺"
+  },
+  {
+    "key": "keep::a secret",
+    "base": "keep",
+    "target": "a secret",
+    "translation_zh": "保守秘密"
+  },
+  {
+    "key": "keep::your balance",
+    "base": "keep",
+    "target": "your balance",
+    "translation_zh": "保持平衡"
+  },
+  {
+    "key": "keep::someone company",
+    "base": "keep",
+    "target": "someone company",
+    "translation_zh": "陪伴某人"
+  },
+  {
+    "key": "keep::your distance",
+    "base": "keep",
+    "target": "your distance",
+    "translation_zh": "保持距离"
+  },
+  {
+    "key": "keep::a straight face",
+    "base": "keep",
+    "target": "a straight face",
+    "translation_zh": "忍住不笑；板着脸"
+  },
+  {
+    "key": "keep::your focus",
+    "base": "keep",
+    "target": "your focus",
+    "translation_zh": "保持专注"
+  },
+  {
+    "key": "keep::going",
+    "base": "keep",
+    "target": "going",
+    "translation_zh": "坚持下去"
+  },
+  {
+    "key": "keep::guard",
+    "base": "keep",
+    "target": "guard",
+    "translation_zh": "站岗；保持警戒"
+  },
+  {
+    "key": "keep::a journal",
+    "base": "keep",
+    "target": "a journal",
+    "translation_zh": "坚持写日记"
+  },
+  {
+    "key": "keep::a level head",
+    "base": "keep",
+    "target": "a level head",
+    "translation_zh": "保持冷静"
+  },
+  {
+    "key": "keep::in mind",
+    "base": "keep",
+    "target": "in mind",
+    "translation_zh": "记住；牢记"
+  },
+  {
+    "key": "keep::pace",
+    "base": "keep",
+    "target": "pace",
+    "translation_zh": "跟上节奏"
+  },
+  {
+    "key": "keep::perspective",
+    "base": "keep",
+    "target": "perspective",
+    "translation_zh": "保持清醒判断"
+  },
+  {
+    "key": "keep::quiet",
+    "base": "keep",
+    "target": "quiet",
+    "translation_zh": "保持安静"
+  },
+  {
+    "key": "keep::safe",
+    "base": "keep",
+    "target": "safe",
+    "translation_zh": "保护安全"
+  },
+  {
+    "key": "keep::score",
+    "base": "keep",
+    "target": "score",
+    "translation_zh": "记分"
+  },
+  {
+    "key": "keep::your spirits up",
+    "base": "keep",
+    "target": "your spirits up",
+    "translation_zh": "保持振作；打起精神"
+  },
+  {
+    "key": "keep::your stance",
+    "base": "keep",
+    "target": "your stance",
+    "translation_zh": "坚持立场"
+  },
+  {
+    "key": "keep::tradition",
+    "base": "keep",
+    "target": "tradition",
+    "translation_zh": "延续传统"
+  },
+  {
+    "key": "keep::track",
+    "base": "keep",
+    "target": "track",
+    "translation_zh": "跟踪进展；掌握动态"
+  },
+  {
+    "key": "keep::watch",
+    "base": "keep",
+    "target": "watch",
+    "translation_zh": "密切注视"
+  },
+  {
+    "key": "keep::working",
+    "base": "keep",
+    "target": "working",
+    "translation_zh": "保持运转"
+  },
+  {
+    "key": "keep::accounts",
+    "base": "keep",
+    "target": "accounts",
+    "translation_zh": "记账"
+  },
+  {
+    "key": "keep::your aim steady",
+    "base": "keep",
+    "target": "your aim steady",
+    "translation_zh": "保持瞄准稳定"
+  },
+  {
+    "key": "keep::attitude",
+    "base": "keep",
+    "target": "attitude",
+    "translation_zh": "保持某种态度"
+  },
+  {
+    "key": "keep::composure",
+    "base": "keep",
+    "target": "composure",
+    "translation_zh": "保持镇定"
+  },
+  {
+    "key": "keep::cool",
+    "base": "keep",
+    "target": "cool",
+    "translation_zh": "保持冷静"
+  },
+  {
+    "key": "keep::count",
+    "base": "keep",
+    "target": "count",
+    "translation_zh": "计数"
+  },
+  {
+    "key": "keep::the flow going",
+    "base": "keep",
+    "target": "the flow going",
+    "translation_zh": "保持流程顺畅"
+  },
+  {
+    "key": "keep::a grip",
+    "base": "keep",
+    "target": "a grip",
+    "translation_zh": "保持掌控；紧握不放"
+  },
+  {
+    "key": "keep::house",
+    "base": "keep",
+    "target": "house",
+    "translation_zh": "操持家务"
+  },
+  {
+    "key": "keep::momentum",
+    "base": "keep",
+    "target": "momentum",
+    "translation_zh": "保持势头"
+  },
+  {
+    "key": "keep::morale high",
+    "base": "keep",
+    "target": "morale high",
+    "translation_zh": "保持士气高涨"
+  },
+  {
+    "key": "keep::order",
+    "base": "keep",
+    "target": "order",
+    "translation_zh": "维持秩序"
+  },
+  {
+    "key": "break::a record",
+    "base": "break",
+    "target": "a record",
+    "translation_zh": "打破纪录"
+  },
+  {
+    "key": "break::silence",
+    "base": "break",
+    "target": "silence",
+    "translation_zh": "打破沉默；先开口"
+  },
+  {
+    "key": "break::the code",
+    "base": "break",
+    "target": "the code",
+    "translation_zh": "破解密码；破译代码"
+  },
+  {
+    "key": "break::the cycle",
+    "base": "break",
+    "target": "the cycle",
+    "translation_zh": "打破循环"
+  },
+  {
+    "key": "miss::a deadline",
+    "base": "miss",
+    "target": "a deadline",
+    "translation_zh": "错过截止日期"
+  },
+  {
+    "key": "break::a fall",
+    "base": "break",
+    "target": "a fall",
+    "translation_zh": "缓冲摔落；减轻坠落冲击"
+  },
+  {
+    "key": "break::free",
+    "base": "break",
+    "target": "free",
+    "translation_zh": "挣脱束缚；获得自由"
+  },
+  {
+    "key": "break::ground",
+    "base": "break",
+    "target": "ground",
+    "translation_zh": "破土动工；开创先河"
+  },
+  {
+    "key": "break::someone's heart",
+    "base": "break",
+    "target": "someone's heart",
+    "translation_zh": "使某人心碎；令人极度伤心"
+  },
+  {
+    "key": "break::the law",
+    "base": "break",
+    "target": "the law",
+    "translation_zh": "违法"
+  },
+  {
+    "key": "break::the limits",
+    "base": "break",
+    "target": "the limits",
+    "translation_zh": "突破极限"
+  },
+  {
+    "key": "break::a link",
+    "base": "break",
+    "target": "a link",
+    "translation_zh": "切断联系"
+  },
+  {
+    "key": "break::a monopoly",
+    "base": "break",
+    "target": "a monopoly",
+    "translation_zh": "打破垄断"
+  },
+  {
+    "key": "break::a nail",
+    "base": "break",
+    "target": "a nail",
+    "translation_zh": "弄断指甲"
+  },
+  {
+    "key": "break::your neck",
+    "base": "break",
+    "target": "your neck",
+    "translation_zh": "拼命干；竭尽全力"
+  },
+  {
+    "key": "break::a pattern",
+    "base": "break",
+    "target": "a pattern",
+    "translation_zh": "打破惯例；改变模式"
+  },
+  {
+    "key": "break::resistance",
+    "base": "break",
+    "target": "resistance",
+    "translation_zh": "克服阻力"
+  },
+  {
+    "key": "break::a routine",
+    "base": "break",
+    "target": "a routine",
+    "translation_zh": "打破日常惯例"
+  },
+  {
+    "key": "break::a rule",
+    "base": "break",
+    "target": "a rule",
+    "translation_zh": "违反规则"
+  },
+  {
+    "key": "break::a spell",
+    "base": "break",
+    "target": "a spell",
+    "translation_zh": "打破（连胜等）局面"
+  },
+  {
+    "key": "break::a sweat",
+    "base": "break",
+    "target": "a sweat",
+    "translation_zh": "出汗"
+  },
+  {
+    "key": "break::tension",
+    "base": "break",
+    "target": "tension",
+    "translation_zh": "缓和紧张气氛"
+  },
+  {
+    "key": "break::a tie",
+    "base": "break",
+    "target": "a tie",
+    "translation_zh": "打破平局"
+  },
+  {
+    "key": "break::wave",
+    "base": "break",
+    "target": "wave",
+    "translation_zh": "破浪前行"
+  },
+  {
+    "key": "break::wind",
+    "base": "break",
+    "target": "wind",
+    "translation_zh": "放屁（非正式说法）"
+  },
+  {
+    "key": "pay::attention",
+    "base": "pay",
+    "target": "attention",
+    "translation_zh": "专心；留意"
+  },
+  {
+    "key": "pay::the price",
+    "base": "pay",
+    "target": "the price",
+    "translation_zh": "付出代价"
+  },
+  {
+    "key": "pay::the bill",
+    "base": "pay",
+    "target": "the bill",
+    "translation_zh": "付账单"
+  },
+  {
+    "key": "pay::compensation",
+    "base": "pay",
+    "target": "compensation",
+    "translation_zh": "支付赔偿金"
+  },
+  {
+    "key": "pay::debt",
+    "base": "pay",
+    "target": "debt",
+    "translation_zh": "还债"
+  },
+  {
+    "key": "pay::deposit",
+    "base": "pay",
+    "target": "deposit",
+    "translation_zh": "付定金；交押金"
+  },
+  {
+    "key": "pay::dividend",
+    "base": "pay",
+    "target": "dividend",
+    "translation_zh": "派发股息"
+  },
+  {
+    "key": "pay::expenses",
+    "base": "pay",
+    "target": "expenses",
+    "translation_zh": "支付开支"
+  },
+  {
+    "key": "pay::a fee",
+    "base": "pay",
+    "target": "a fee",
+    "translation_zh": "缴纳费用"
+  },
+  {
+    "key": "pay::a fine",
+    "base": "pay",
+    "target": "a fine",
+    "translation_zh": "缴纳罚款"
+  },
+  {
+    "key": "pay::homage",
+    "base": "pay",
+    "target": "homage",
+    "translation_zh": "表示敬意"
+  },
+  {
+    "key": "pay::insurance",
+    "base": "pay",
+    "target": "insurance",
+    "translation_zh": "缴保险费"
+  },
+  {
+    "key": "pay::a penalty",
+    "base": "pay",
+    "target": "a penalty",
+    "translation_zh": "缴纳罚金"
+  },
+  {
+    "key": "pay::rent",
+    "base": "pay",
+    "target": "rent",
+    "translation_zh": "付房租"
+  },
+  {
+    "key": "pay::tax",
+    "base": "pay",
+    "target": "tax",
+    "translation_zh": "缴税"
+  },
+  {
+    "key": "pay::tribute",
+    "base": "pay",
+    "target": "tribute",
+    "translation_zh": "致敬；称颂"
+  },
+  {
+    "key": "pay::wages",
+    "base": "pay",
+    "target": "wages",
+    "translation_zh": "发放工资"
+  },
+  {
+    "key": "pay::a bonus",
+    "base": "pay",
+    "target": "a bonus",
+    "translation_zh": "发奖金"
+  },
+  {
+    "key": "pay::charges",
+    "base": "pay",
+    "target": "charges",
+    "translation_zh": "支付各项费用"
+  },
+  {
+    "key": "pay::commission",
+    "base": "pay",
+    "target": "commission",
+    "translation_zh": "支付佣金"
+  },
+  {
+    "key": "pay::damages",
+    "base": "pay",
+    "target": "damages",
+    "translation_zh": "赔偿损失"
+  },
+  {
+    "key": "pay::dues",
+    "base": "pay",
+    "target": "dues",
+    "translation_zh": "缴会费"
+  },
+  {
+    "key": "pay::a fare",
+    "base": "pay",
+    "target": "a fare",
+    "translation_zh": "付车费/船费等"
+  },
+  {
+    "key": "pay::invoice",
+    "base": "pay",
+    "target": "invoice",
+    "translation_zh": "按发票付款"
+  },
+  {
+    "key": "pay::mortgage",
+    "base": "pay",
+    "target": "mortgage",
+    "translation_zh": "偿还房贷"
+  },
+  {
+    "key": "catch::fire",
+    "base": "catch",
+    "target": "fire",
+    "translation_zh": "着火"
+  },
+  {
+    "key": "catch::a cold",
+    "base": "catch",
+    "target": "a cold",
+    "translation_zh": "感冒"
+  },
+  {
+    "key": "catch::a bus",
+    "base": "catch",
+    "target": "a bus",
+    "translation_zh": "赶上公交车"
+  },
+  {
+    "key": "catch::the flu",
+    "base": "catch",
+    "target": "the flu",
+    "translation_zh": "患流感"
+  },
+  {
+    "key": "catch::a glimpse",
+    "base": "catch",
+    "target": "a glimpse",
+    "translation_zh": "瞥见"
+  },
+  {
+    "key": "catch::an infection",
+    "base": "catch",
+    "target": "an infection",
+    "translation_zh": "感染"
+  },
+  {
+    "key": "catch::light",
+    "base": "catch",
+    "target": "light",
+    "translation_zh": "被照亮；反光"
+  },
+  {
+    "key": "catch::pneumonia",
+    "base": "catch",
+    "target": "pneumonia",
+    "translation_zh": "患肺炎"
+  },
+  {
+    "key": "catch::sight of something",
+    "base": "catch",
+    "target": "sight of something",
+    "translation_zh": "突然看见某物"
+  },
+  {
+    "key": "catch::a train",
+    "base": "catch",
+    "target": "a train",
+    "translation_zh": "赶上火车"
+  },
+  {
+    "key": "catch::a virus",
+    "base": "catch",
+    "target": "a virus",
+    "translation_zh": "感染病毒"
+  },
+  {
+    "key": "catch::fish",
+    "base": "catch",
+    "target": "fish",
+    "translation_zh": "钓到鱼；捕到鱼"
+  },
+  {
+    "key": "catch::a thief",
+    "base": "catch",
+    "target": "a thief",
+    "translation_zh": "抓住小偷"
+  },
+  {
+    "key": "catch::a scent",
+    "base": "catch",
+    "target": "a scent",
+    "translation_zh": "闻到气味"
+  },
+  {
+    "key": "catch::the drift",
+    "base": "catch",
+    "target": "the drift",
+    "translation_zh": "领会大意"
+  },
+  {
+    "key": "catch::feelings",
+    "base": "catch",
+    "target": "feelings",
+    "translation_zh": "产生好感"
+  },
+  {
+    "key": "catch::a fever",
+    "base": "catch",
+    "target": "a fever",
+    "translation_zh": "发烧"
+  },
+  {
+    "key": "catch::prey",
+    "base": "catch",
+    "target": "prey",
+    "translation_zh": "捕获猎物"
+  },
+  {
+    "key": "catch::a signal",
+    "base": "catch",
+    "target": "a signal",
+    "translation_zh": "接收到信号"
+  },
+  {
+    "key": "catch::COVID-19",
+    "base": "catch",
+    "target": "COVID-19",
+    "translation_zh": "感染新冠"
+  },
+  {
+    "key": "do::homework",
+    "base": "do",
+    "target": "homework",
+    "translation_zh": "做作业"
+  },
+  {
+    "key": "do::a favor",
+    "base": "do",
+    "target": "a favor",
+    "translation_zh": "帮个忙"
+  },
+  {
+    "key": "do::business",
+    "base": "do",
+    "target": "business",
+    "translation_zh": "做生意；经商"
+  },
+  {
+    "key": "do::calculations",
+    "base": "do",
+    "target": "calculations",
+    "translation_zh": "做计算"
+  },
+  {
+    "key": "do::cleaning",
+    "base": "do",
+    "target": "cleaning",
+    "translation_zh": "打扫卫生"
+  },
+  {
+    "key": "do::cooking",
+    "base": "do",
+    "target": "cooking",
+    "translation_zh": "做饭"
+  },
+  {
+    "key": "do::dishes",
+    "base": "do",
+    "target": "dishes",
+    "translation_zh": "洗碗"
+  },
+  {
+    "key": "do::good",
+    "base": "do",
+    "target": "good",
+    "translation_zh": "做好事；行善"
+  },
+  {
+    "key": "do::hair",
+    "base": "do",
+    "target": "hair",
+    "translation_zh": "做头发；做发型"
+  },
+  {
+    "key": "do::harm",
+    "base": "do",
+    "target": "harm",
+    "translation_zh": "造成伤害"
+  },
+  {
+    "key": "do::an inspection",
+    "base": "do",
+    "target": "an inspection",
+    "translation_zh": "进行检查"
+  },
+  {
+    "key": "do::ironing",
+    "base": "do",
+    "target": "ironing",
+    "translation_zh": "熨衣服"
+  },
+  {
+    "key": "do::a kindness",
+    "base": "do",
+    "target": "a kindness",
+    "translation_zh": "行善；示好"
+  },
+  {
+    "key": "do::laundry",
+    "base": "do",
+    "target": "laundry",
+    "translation_zh": "洗衣服"
+  },
+  {
+    "key": "do::math",
+    "base": "do",
+    "target": "math",
+    "translation_zh": "做数学题"
+  },
+  {
+    "key": "do::reading",
+    "base": "do",
+    "target": "reading",
+    "translation_zh": "阅读"
+  },
+  {
+    "key": "do::research",
+    "base": "do",
+    "target": "research",
+    "translation_zh": "做研究"
+  },
+  {
+    "key": "do::shopping",
+    "base": "do",
+    "target": "shopping",
+    "translation_zh": "购物"
+  },
+  {
+    "key": "do::stretching",
+    "base": "do",
+    "target": "stretching",
+    "translation_zh": "做拉伸"
+  },
+  {
+    "key": "do::tasks",
+    "base": "do",
+    "target": "tasks",
+    "translation_zh": "完成任务"
+  },
+  {
+    "key": "do::training",
+    "base": "do",
+    "target": "training",
+    "translation_zh": "参加训练"
+  },
+  {
+    "key": "do::tests",
+    "base": "do",
+    "target": "tests",
+    "translation_zh": "做测试；进行检查"
+  },
+  {
+    "key": "do::yoga",
+    "base": "do",
+    "target": "yoga",
+    "translation_zh": "练瑜伽"
+  },
+  {
+    "key": "do::writing",
+    "base": "do",
+    "target": "writing",
+    "translation_zh": "写作"
+  },
+  {
+    "key": "do::chores",
+    "base": "do",
+    "target": "chores",
+    "translation_zh": "做家务琐事"
+  },
+  {
+    "key": "do::paperwork",
+    "base": "do",
+    "target": "paperwork",
+    "translation_zh": "处理文书"
+  },
+  {
+    "key": "do::gardening",
+    "base": "do",
+    "target": "gardening",
+    "translation_zh": "做园艺"
+  },
+  {
+    "key": "do::meditation",
+    "base": "do",
+    "target": "meditation",
+    "translation_zh": "冥想"
+  },
+  {
+    "key": "do::revision",
+    "base": "do",
+    "target": "revision",
+    "translation_zh": "复习功课"
+  },
+  {
+    "key": "do::repairs",
+    "base": "do",
+    "target": "repairs",
+    "translation_zh": "修理"
+  },
+  {
+    "key": "do::housework",
+    "base": "do",
+    "target": "housework",
+    "translation_zh": "做家务"
+  },
+  {
+    "key": "do::sewing",
+    "base": "do",
+    "target": "sewing",
+    "translation_zh": "缝纫"
+  },
+  {
+    "key": "do::coding",
+    "base": "do",
+    "target": "coding",
+    "translation_zh": "写代码"
+  },
+  {
+    "key": "do::charity work",
+    "base": "do",
+    "target": "charity work",
+    "translation_zh": "做慈善"
+  },
+  {
+    "key": "do::drills",
+    "base": "do",
+    "target": "drills",
+    "translation_zh": "做操练"
+  },
+  {
+    "key": "set::an alarm",
+    "base": "set",
+    "target": "an alarm",
+    "translation_zh": "设闹钟"
+  },
+  {
+    "key": "set::an agenda",
+    "base": "set",
+    "target": "an agenda",
+    "translation_zh": "设定议程"
+  },
+  {
+    "key": "set::a benchmark",
+    "base": "set",
+    "target": "a benchmark",
+    "translation_zh": "设定基准"
+  },
+  {
+    "key": "set::the clock",
+    "base": "set",
+    "target": "the clock",
+    "translation_zh": "对表；校准时钟"
+  },
+  {
+    "key": "set::conditions",
+    "base": "set",
+    "target": "conditions",
+    "translation_zh": "设定条件"
+  },
+  {
+    "key": "set::a course",
+    "base": "set",
+    "target": "a course",
+    "translation_zh": "设定航向；制定路线"
+  },
+  {
+    "key": "set::a date",
+    "base": "set",
+    "target": "a date",
+    "translation_zh": "定下日期"
+  },
+  {
+    "key": "set::direction",
+    "base": "set",
+    "target": "direction",
+    "translation_zh": "指明方向"
+  },
+  {
+    "key": "set::expectations",
+    "base": "set",
+    "target": "expectations",
+    "translation_zh": "设定预期"
+  },
+  {
+    "key": "set::goals",
+    "base": "set",
+    "target": "goals",
+    "translation_zh": "设定目标"
+  },
+  {
+    "key": "set::limits",
+    "base": "set",
+    "target": "limits",
+    "translation_zh": "设定上限；划定界限"
+  },
+  {
+    "key": "set::mood",
+    "base": "set",
+    "target": "mood",
+    "translation_zh": "定下基调；营造气氛"
+  },
+  {
+    "key": "set::a precedent",
+    "base": "set",
+    "target": "a precedent",
+    "translation_zh": "开创先例"
+  },
+  {
+    "key": "set::priorities",
+    "base": "set",
+    "target": "priorities",
+    "translation_zh": "排定优先顺序"
+  },
+  {
+    "key": "set::rules",
+    "base": "set",
+    "target": "rules",
+    "translation_zh": "制定规则"
+  },
+  {
+    "key": "set::the table",
+    "base": "set",
+    "target": "the table",
+    "translation_zh": "摆餐具"
+  },
+  {
+    "key": "set::targets",
+    "base": "set",
+    "target": "targets",
+    "translation_zh": "设定指标"
+  },
+  {
+    "key": "set::tone",
+    "base": "set",
+    "target": "tone",
+    "translation_zh": "定下基调"
+  },
+  {
+    "key": "set::a trend",
+    "base": "set",
+    "target": "a trend",
+    "translation_zh": "引领潮流"
+  },
+  {
+    "key": "set::a trap",
+    "base": "set",
+    "target": "a trap",
+    "translation_zh": "设陷阱"
+  },
+  {
+    "key": "set::boundaries",
+    "base": "set",
+    "target": "boundaries",
+    "translation_zh": "划定界限"
+  },
+  {
+    "key": "set::a password",
+    "base": "set",
+    "target": "a password",
+    "translation_zh": "设置密码"
+  },
+  {
+    "key": "set::a timer",
+    "base": "set",
+    "target": "a timer",
+    "translation_zh": "设置计时器"
+  },
+  {
+    "key": "set::a thermostat",
+    "base": "set",
+    "target": "a thermostat",
+    "translation_zh": "调节恒温器；设定温度"
+  },
+  {
+    "key": "set::a quota",
+    "base": "set",
+    "target": "a quota",
+    "translation_zh": "设定限额"
+  },
+  {
+    "key": "set::an objective",
+    "base": "set",
+    "target": "an objective",
+    "translation_zh": "确立目标"
+  },
+  {
+    "key": "set::a framework",
+    "base": "set",
+    "target": "a framework",
+    "translation_zh": "建立框架"
+  },
+  {
+    "key": "set::a marker",
+    "base": "set",
+    "target": "a marker",
+    "translation_zh": "做记号"
+  },
+  {
+    "key": "set::a perimeter",
+    "base": "set",
+    "target": "a perimeter",
+    "translation_zh": "标出周界"
+  },
+  {
+    "key": "set::a foundation",
+    "base": "set",
+    "target": "a foundation",
+    "translation_zh": "打下基础"
+  },
+  {
+    "key": "set::settings",
+    "base": "set",
+    "target": "settings",
+    "translation_zh": "设置参数"
+  },
+  {
+    "key": "set::a sequence",
+    "base": "set",
+    "target": "a sequence",
+    "translation_zh": "安排顺序"
+  },
+  {
+    "key": "set::theme",
+    "base": "set",
+    "target": "theme",
+    "translation_zh": "设定主题"
+  },
+  {
+    "key": "set::a milestone",
+    "base": "set",
+    "target": "a milestone",
+    "translation_zh": "设定里程碑"
+  },
+  {
+    "key": "set::a budget",
+    "base": "set",
+    "target": "a budget",
+    "translation_zh": "编制预算"
+  },
+  {
+    "key": "set::a lineup",
+    "base": "set",
+    "target": "a lineup",
+    "translation_zh": "排定阵容"
+  },
+  {
+    "key": "set::a protocol",
+    "base": "set",
+    "target": "a protocol",
+    "translation_zh": "规定流程"
+  },
+  {
+    "key": "set::the context",
+    "base": "set",
+    "target": "the context",
+    "translation_zh": "交代背景"
+  },
+  {
+    "key": "set::sail",
+    "base": "set",
+    "target": "sail",
+    "translation_zh": "启航"
+  },
+  {
+    "key": "set::the terms",
+    "base": "set",
+    "target": "the terms",
+    "translation_zh": "约定条款"
+  },
+  {
+    "key": "run::a campaign",
+    "base": "run",
+    "target": "a campaign",
+    "translation_zh": "发起活动；开展宣传"
+  },
+  {
+    "key": "run::errands",
+    "base": "run",
+    "target": "errands",
+    "translation_zh": "跑腿办事"
+  },
+  {
+    "key": "run::an experiment",
+    "base": "run",
+    "target": "an experiment",
+    "translation_zh": "做实验"
+  },
+  {
+    "key": "run::a factory",
+    "base": "run",
+    "target": "a factory",
+    "translation_zh": "办厂；运营工厂"
+  },
+  {
+    "key": "run::a hotel",
+    "base": "run",
+    "target": "a hotel",
+    "translation_zh": "经营旅馆"
+  },
+  {
+    "key": "run::interference",
+    "base": "run",
+    "target": "interference",
+    "translation_zh": "干扰信号"
+  },
+  {
+    "key": "run::a machine",
+    "base": "run",
+    "target": "a machine",
+    "translation_zh": "操作机器"
+  },
+  {
+    "key": "run::a marathon",
+    "base": "run",
+    "target": "a marathon",
+    "translation_zh": "跑马拉松"
+  },
+  {
+    "key": "run::an operation",
+    "base": "run",
+    "target": "an operation",
+    "translation_zh": "运作；主持行动"
+  },
+  {
+    "key": "run::a program",
+    "base": "run",
+    "target": "a program",
+    "translation_zh": "运行程序"
+  },
+  {
+    "key": "run::a race",
+    "base": "run",
+    "target": "a race",
+    "translation_zh": "参加比赛跑步"
+  },
+  {
+    "key": "run::a restaurant",
+    "base": "run",
+    "target": "a restaurant",
+    "translation_zh": "经营餐馆"
+  },
+  {
+    "key": "run::a school",
+    "base": "run",
+    "target": "a school",
+    "translation_zh": "办学；管理学校"
+  },
+  {
+    "key": "run::a service",
+    "base": "run",
+    "target": "a service",
+    "translation_zh": "运营服务"
+  },
+  {
+    "key": "run::a shop",
+    "base": "run",
+    "target": "a shop",
+    "translation_zh": "经营店铺"
+  },
+  {
+    "key": "run::a simulation",
+    "base": "run",
+    "target": "a simulation",
+    "translation_zh": "运行仿真"
+  },
+  {
+    "key": "run::software",
+    "base": "run",
+    "target": "software",
+    "translation_zh": "运行软件"
+  },
+  {
+    "key": "run::system",
+    "base": "run",
+    "target": "system",
+    "translation_zh": "运行系统"
+  },
+  {
+    "key": "run::a test",
+    "base": "run",
+    "target": "a test",
+    "translation_zh": "运行测试"
+  },
+  {
+    "key": "run::a trial",
+    "base": "run",
+    "target": "a trial",
+    "translation_zh": "进行试验"
+  },
+  {
+    "key": "run::workshop",
+    "base": "run",
+    "target": "workshop",
+    "translation_zh": "举办工作坊"
+  },
+  {
+    "key": "run::an agency",
+    "base": "run",
+    "target": "an agency",
+    "translation_zh": "经营代理机构"
+  },
+  {
+    "key": "run::a bath",
+    "base": "run",
+    "target": "a bath",
+    "translation_zh": "放洗澡水"
+  },
+  {
+    "key": "run::a check",
+    "base": "run",
+    "target": "a check",
+    "translation_zh": "兑付支票；核查"
+  },
+  {
+    "key": "run::a clinic",
+    "base": "run",
+    "target": "a clinic",
+    "translation_zh": "开办诊所"
+  },
+  {
+    "key": "run::a database",
+    "base": "run",
+    "target": "a database",
+    "translation_zh": "操作数据库"
+  },
+  {
+    "key": "run::an engine",
+    "base": "run",
+    "target": "an engine",
+    "translation_zh": "发动引擎"
+  },
+  {
+    "key": "run::an event",
+    "base": "run",
+    "target": "an event",
+    "translation_zh": "举办活动"
+  },
+  {
+    "key": "run::a farm",
+    "base": "run",
+    "target": "a farm",
+    "translation_zh": "经营农场"
+  },
+  {
+    "key": "run::a household",
+    "base": "run",
+    "target": "a household",
+    "translation_zh": "操持家务"
+  },
+  {
+    "key": "run::a lab",
+    "base": "run",
+    "target": "a lab",
+    "translation_zh": "管理实验室"
+  },
+  {
+    "key": "run::a line",
+    "base": "run",
+    "target": "a line",
+    "translation_zh": "使排成一行；运转生产线"
+  },
+  {
+    "key": "run::a query",
+    "base": "run",
+    "target": "a query",
+    "translation_zh": "执行查询"
+  },
+  {
+    "key": "run::a route",
+    "base": "run",
+    "target": "a route",
+    "translation_zh": "沿路线行驶"
+  },
+  {
+    "key": "run::a search",
+    "base": "run",
+    "target": "a search",
+    "translation_zh": "执行搜索"
+  },
+  {
+    "key": "run::a session",
+    "base": "run",
+    "target": "a session",
+    "translation_zh": "主持一场会议/活动"
+  },
+  {
+    "key": "run::a store",
+    "base": "run",
+    "target": "a store",
+    "translation_zh": "经营商店"
+  },
+  {
+    "key": "run::a tournament",
+    "base": "run",
+    "target": "a tournament",
+    "translation_zh": "举办锦标赛"
+  },
+  {
+    "key": "run::website",
+    "base": "run",
+    "target": "website",
+    "translation_zh": "运营网站"
+  },
+  {
+    "key": "run::a wire",
+    "base": "run",
+    "target": "a wire",
+    "translation_zh": "布线"
+  },
+  {
+    "key": "hold::a button",
+    "base": "hold",
+    "target": "a button",
+    "translation_zh": "按住按钮"
+  },
+  {
+    "key": "hold::a ceremony",
+    "base": "hold",
+    "target": "a ceremony",
+    "translation_zh": "举行仪式"
+  },
+  {
+    "key": "hold::a conference",
+    "base": "hold",
+    "target": "a conference",
+    "translation_zh": "举办会议"
+  },
+  {
+    "key": "hold::a conversation",
+    "base": "hold",
+    "target": "a conversation",
+    "translation_zh": "进行交谈"
+  },
+  {
+    "key": "hold::a debate",
+    "base": "hold",
+    "target": "a debate",
+    "translation_zh": "举行辩论"
+  },
+  {
+    "key": "hold::an election",
+    "base": "hold",
+    "target": "an election",
+    "translation_zh": "举行选举"
+  },
+  {
+    "key": "hold::a hearing",
+    "base": "hold",
+    "target": "a hearing",
+    "translation_zh": "举行听证会"
+  },
+  {
+    "key": "hold::office",
+    "base": "hold",
+    "target": "office",
+    "translation_zh": "任职；执政"
+  },
+  {
+    "key": "hold::a party",
+    "base": "hold",
+    "target": "a party",
+    "translation_zh": "举办聚会"
+  },
+  {
+    "key": "hold::power",
+    "base": "hold",
+    "target": "power",
+    "translation_zh": "掌权"
+  },
+  {
+    "key": "hold::a referendum",
+    "base": "hold",
+    "target": "a referendum",
+    "translation_zh": "举行公投"
+  },
+  {
+    "key": "hold::shares",
+    "base": "hold",
+    "target": "shares",
+    "translation_zh": "持有股份"
+  },
+  {
+    "key": "hold::steady",
+    "base": "hold",
+    "target": "steady",
+    "translation_zh": "保持稳定"
+  },
+  {
+    "key": "hold::your tongue",
+    "base": "hold",
+    "target": "your tongue",
+    "translation_zh": "忍住不说"
+  },
+  {
+    "key": "hold::a view",
+    "base": "hold",
+    "target": "a view",
+    "translation_zh": "持有观点"
+  },
+  {
+    "key": "hold::your breath",
+    "base": "hold",
+    "target": "your breath",
+    "translation_zh": "屏住呼吸"
+  },
+  {
+    "key": "hold::a key",
+    "base": "hold",
+    "target": "a key",
+    "translation_zh": "拿着钥匙"
+  },
+  {
+    "key": "hold::a phone",
+    "base": "hold",
+    "target": "a phone",
+    "translation_zh": "拿着电话"
+  },
+  {
+    "key": "hold::a pose",
+    "base": "hold",
+    "target": "a pose",
+    "translation_zh": "保持姿势"
+  },
+  {
+    "key": "hold::a license",
+    "base": "hold",
+    "target": "a license",
+    "translation_zh": "持有执照"
+  },
+  {
+    "key": "hold::a mirror",
+    "base": "hold",
+    "target": "a mirror",
+    "translation_zh": "举着镜子"
+  },
+  {
+    "key": "hold::a patent",
+    "base": "hold",
+    "target": "a patent",
+    "translation_zh": "持有专利"
+  },
+  {
+    "key": "hold::a title",
+    "base": "hold",
+    "target": "a title",
+    "translation_zh": "保住冠军头衔"
+  },
+  {
+    "key": "hold::a visa",
+    "base": "hold",
+    "target": "a visa",
+    "translation_zh": "持有签证"
+  },
+  {
+    "key": "hold::authority",
+    "base": "hold",
+    "target": "authority",
+    "translation_zh": "拥有权威；掌有权力"
+  },
+  {
+    "key": "hold::an auction",
+    "base": "hold",
+    "target": "an auction",
+    "translation_zh": "主持拍卖"
+  },
+  {
+    "key": "hold::a seminar",
+    "base": "hold",
+    "target": "a seminar",
+    "translation_zh": "举办研讨会"
+  },
+  {
+    "key": "hold::a picnic",
+    "base": "hold",
+    "target": "a picnic",
+    "translation_zh": "举办野餐"
+  },
+  {
+    "key": "hold::a prayer",
+    "base": "hold",
+    "target": "a prayer",
+    "translation_zh": "带领祷告"
+  },
+  {
+    "key": "hold::a vote",
+    "base": "hold",
+    "target": "a vote",
+    "translation_zh": "组织投票"
+  },
+  {
+    "key": "hold::talks",
+    "base": "hold",
+    "target": "talks",
+    "translation_zh": "举行会谈"
+  },
+  {
+    "key": "hold::a trial",
+    "base": "hold",
+    "target": "a trial",
+    "translation_zh": "主持审判"
+  },
+  {
+    "key": "hold::a grudge",
+    "base": "hold",
+    "target": "a grudge",
+    "translation_zh": "怀恨在心"
+  },
+  {
+    "key": "hold::a belief",
+    "base": "hold",
+    "target": "a belief",
+    "translation_zh": "坚信；持有信念"
+  },
+  {
+    "key": "hold::stock",
+    "base": "hold",
+    "target": "stock",
+    "translation_zh": "持有股票"
+  },
+  {
+    "key": "raise::awareness",
+    "base": "raise",
+    "target": "awareness",
+    "translation_zh": "提高认识；加强宣传"
+  },
+  {
+    "key": "raise::the bar",
+    "base": "raise",
+    "target": "the bar",
+    "translation_zh": "提高标准"
+  },
+  {
+    "key": "raise::capital",
+    "base": "raise",
+    "target": "capital",
+    "translation_zh": "筹集资金"
+  },
+  {
+    "key": "raise::cash",
+    "base": "raise",
+    "target": "cash",
+    "translation_zh": "筹集现金"
+  },
+  {
+    "key": "raise::concerns",
+    "base": "raise",
+    "target": "concerns",
+    "translation_zh": "引起担忧"
+  },
+  {
+    "key": "raise::doubts",
+    "base": "raise",
+    "target": "doubts",
+    "translation_zh": "引起怀疑"
+  },
+  {
+    "key": "raise::eyebrows",
+    "base": "raise",
+    "target": "eyebrows",
+    "translation_zh": "令人侧目；表示惊讶"
+  },
+  {
+    "key": "raise::a flag",
+    "base": "raise",
+    "target": "a flag",
+    "translation_zh": "升旗"
+  },
+  {
+    "key": "raise::funds",
+    "base": "raise",
+    "target": "funds",
+    "translation_zh": "筹款；募集资金"
+  },
+  {
+    "key": "raise::a glass",
+    "base": "raise",
+    "target": "a glass",
+    "translation_zh": "举杯祝酒"
+  },
+  {
+    "key": "raise::income",
+    "base": "raise",
+    "target": "income",
+    "translation_zh": "提高收入"
+  },
+  {
+    "key": "raise::objections",
+    "base": "raise",
+    "target": "objections",
+    "translation_zh": "提出异议"
+  },
+  {
+    "key": "raise::a possibility",
+    "base": "raise",
+    "target": "a possibility",
+    "translation_zh": "提出可能性；抛出想法"
+  },
+  {
+    "key": "raise::prices",
+    "base": "raise",
+    "target": "prices",
+    "translation_zh": "提价"
+  },
+  {
+    "key": "raise::profile",
+    "base": "raise",
+    "target": "profile",
+    "translation_zh": "提高知名度"
+  },
+  {
+    "key": "raise::questions",
+    "base": "raise",
+    "target": "questions",
+    "translation_zh": "提出疑问"
+  },
+  {
+    "key": "raise::quality",
+    "base": "raise",
+    "target": "quality",
+    "translation_zh": "提高质量"
+  },
+  {
+    "key": "raise::rates",
+    "base": "raise",
+    "target": "rates",
+    "translation_zh": "提高费率"
+  },
+  {
+    "key": "raise::salaries",
+    "base": "raise",
+    "target": "salaries",
+    "translation_zh": "加薪"
+  },
+  {
+    "key": "raise::stakes",
+    "base": "raise",
+    "target": "stakes",
+    "translation_zh": "抬高赌注；加大风险或回报"
+  },
+  {
+    "key": "raise::volume",
+    "base": "raise",
+    "target": "volume",
+    "translation_zh": "调高音量"
+  },
+  {
+    "key": "raise::an argument",
+    "base": "raise",
+    "target": "an argument",
+    "translation_zh": "提出论点；据理力争"
+  },
+  {
+    "key": "raise::barriers",
+    "base": "raise",
+    "target": "barriers",
+    "translation_zh": "设置障碍"
+  },
+  {
+    "key": "raise::a point",
+    "base": "raise",
+    "target": "a point",
+    "translation_zh": "提出要点"
+  },
+  {
+    "key": "raise::pressure",
+    "base": "raise",
+    "target": "pressure",
+    "translation_zh": "加大压力"
+  },
+  {
+    "key": "raise::the standard",
+    "base": "raise",
+    "target": "the standard",
+    "translation_zh": "提高标准"
+  },
+  {
+    "key": "raise::the temperature",
+    "base": "raise",
+    "target": "the temperature",
+    "translation_zh": "升高温度；给房间加温"
+  },
+  {
+    "key": "raise::a topic",
+    "base": "raise",
+    "target": "a topic",
+    "translation_zh": "提出话题"
+  },
+  {
+    "key": "raise::your voice",
+    "base": "raise",
+    "target": "your voice",
+    "translation_zh": "提高嗓门"
+  },
+  {
+    "key": "raise::a wall",
+    "base": "raise",
+    "target": "a wall",
+    "translation_zh": "砌墙"
+  },
+  {
+    "key": "raise::your weight",
+    "base": "raise",
+    "target": "your weight",
+    "translation_zh": "增加体重"
+  },
+  {
+    "key": "raise::yields",
+    "base": "raise",
+    "target": "yields",
+    "translation_zh": "提高产量；提升收益率"
+  },
+  {
+    "key": "raise::cattle",
+    "base": "raise",
+    "target": "cattle",
+    "translation_zh": "饲养牲畜"
+  },
+  {
+    "key": "raise::crops",
+    "base": "raise",
+    "target": "crops",
+    "translation_zh": "种植作物"
+  },
+  {
+    "key": "raise::your hand",
+    "base": "raise",
+    "target": "your hand",
+    "translation_zh": "举手"
+  },
+  {
+    "key": "raise::your knee",
+    "base": "raise",
+    "target": "your knee",
+    "translation_zh": "抬起膝盖"
+  },
+  {
+    "key": "raise::a loan",
+    "base": "raise",
+    "target": "a loan",
+    "translation_zh": "取得贷款；举债"
+  },
+  {
+    "key": "raise::revenue",
+    "base": "raise",
+    "target": "revenue",
+    "translation_zh": "增加收入"
+  },
+  {
+    "key": "raise::spirits",
+    "base": "raise",
+    "target": "spirits",
+    "translation_zh": "鼓舞士气"
+  },
+  {
+    "key": "raise::taxes",
+    "base": "raise",
+    "target": "taxes",
+    "translation_zh": "增税"
+  },
+  {
+    "key": "raise::the ceiling",
+    "base": "raise",
+    "target": "the ceiling",
+    "translation_zh": "提高上限"
+  },
+  {
+    "key": "raise::a bid",
+    "base": "raise",
+    "target": "a bid",
+    "translation_zh": "抬价竞拍"
+  },
+  {
+    "key": "raise::an estimate",
+    "base": "raise",
+    "target": "an estimate",
+    "translation_zh": "上调估计"
+  },
+  {
+    "key": "raise::a family",
+    "base": "raise",
+    "target": "a family",
+    "translation_zh": "养家"
+  },
+  {
+    "key": "raise::hopes",
+    "base": "raise",
+    "target": "hopes",
+    "translation_zh": "燃起希望"
+  },
+  {
+    "key": "raise::children",
+    "base": "raise",
+    "target": "children",
+    "translation_zh": "抚养孩子"
+  },
+  {
+    "key": "raise::a banner",
+    "base": "raise",
+    "target": "a banner",
+    "translation_zh": "举起横幅"
+  },
+  {
+    "key": "raise::a complaint",
+    "base": "raise",
+    "target": "a complaint",
+    "translation_zh": "提出投诉"
+  },
+  {
+    "key": "raise::demand",
+    "base": "raise",
+    "target": "demand",
+    "translation_zh": "刺激需求；抬高需求"
+  },
+  {
+    "key": "raise::expectations",
+    "base": "raise",
+    "target": "expectations",
+    "translation_zh": "抬高期望"
+  }
+]

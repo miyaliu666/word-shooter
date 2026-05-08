@@ -1,0 +1,287 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 18px;
+  --background: #0a0a23;
+  --foreground: #f5f6f7;
+  --card: #1b1b32;
+  --card-foreground: #ffffff;
+  --popover: #1b1b32;
+  --popover-foreground: #f5f6f7;
+  --primary: #f1be32;
+  --primary-foreground: #0a0a23;
+  --secondary: #2a2a40;
+  --secondary-foreground: #dfdfe2;
+  --muted: #2a2a40;
+  --muted-foreground: #858591;
+  --accent: #99c9ff;
+  --accent-foreground: #0a0a23;
+  --success: #acd157;
+  --success-foreground: #0a0a23;
+  --destructive: #ffadad;
+  --destructive-foreground: #0a0a23;
+  --border: #3b3b4f;
+  --input: #1b1b32;
+  --input-background: #0a0a23;
+  --switch-background: #3b3b4f;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #198eee;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: #0a0a23;
+  --sidebar-foreground: #f5f6f7;
+  --sidebar-primary: #f1be32;
+  --sidebar-primary-foreground: #0a0a23;
+  --sidebar-accent: #2a2a40;
+  --sidebar-accent-foreground: #dfdfe2;
+  --sidebar-border: #3b3b4f;
+  --sidebar-ring: #198eee;
+}
+
+.light {
+  --background: #e6edf5;
+  --foreground: #0a0a23;
+  --card: #ffffff;
+  --card-foreground: #0a0a23;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a23;
+  --primary: #d4a012;
+  --primary-foreground: #0a0a23;
+  --secondary: #d8e2ef;
+  --secondary-foreground: #1b1b32;
+  --muted: #cfd9e8;
+  --muted-foreground: #4a5568;
+  --accent: #198eee;
+  --accent-foreground: #ffffff;
+  --success: #5a8f2a;
+  --success-foreground: #ffffff;
+  --destructive: #c53030;
+  --destructive-foreground: #ffffff;
+  --border: #b8c4d6;
+  --input: #e2eaf5;
+  --input-background: #f4f7fb;
+  --switch-background: #b8c4d6;
+  --ring: #198eee;
+  --sidebar: #e6edf5;
+  --sidebar-foreground: #0a0a23;
+  --sidebar-primary: #d4a012;
+  --sidebar-primary-foreground: #0a0a23;
+  --sidebar-accent: #d8e2ef;
+  --sidebar-accent-foreground: #1b1b32;
+  --sidebar-border: #b8c4d6;
+  --sidebar-ring: #198eee;
+}
+
+.dark {
+  --background: #0a0a23;
+  --foreground: #f5f6f7;
+  --card: #1b1b32;
+  --card-foreground: #ffffff;
+  --popover: #1b1b32;
+  --popover-foreground: #f5f6f7;
+  --primary: #f1be32;
+  --primary-foreground: #0a0a23;
+  --secondary: #2a2a40;
+  --secondary-foreground: #dfdfe2;
+  --muted: #2a2a40;
+  --muted-foreground: #858591;
+  --accent: #99c9ff;
+  --accent-foreground: #0a0a23;
+  --success: #acd157;
+  --success-foreground: #0a0a23;
+  --destructive: #ffadad;
+  --destructive-foreground: #0a0a23;
+  --border: #3b3b4f;
+  --input: #1b1b32;
+  --ring: #198eee;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: #0a0a23;
+  --sidebar-foreground: #f5f6f7;
+  --sidebar-primary: #f1be32;
+  --sidebar-primary-foreground: #0a0a23;
+  --sidebar-accent: #2a2a40;
+  --sidebar-accent-foreground: #dfdfe2;
+  --sidebar-border: #3b3b4f;
+  --sidebar-ring: #198eee;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: Hack-ZeroSlash, Hack, 'Fira Mono', Menlo, Consolas, monospace;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+@keyframes oceanDrift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-1.5%, 1.25%, 0) scale(1.03);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes waveRoll {
+  0% {
+    background-position: 50% 0%, 0% 0%, 0% 0%;
+  }
+  50% {
+    background-position: 50% 12%, 24% 34%, 0% 0%;
+  }
+  100% {
+    background-position: 50% 24%, 48% 68%, 0% 0%;
+  }
+}
+
+@layer components {
+  .ocean-deep-bg {
+    background:
+      radial-gradient(120% 72% at 50% -18%, color-mix(in srgb, white 9%, transparent), transparent 44%),
+      repeating-radial-gradient(ellipse at 50% -34%, color-mix(in srgb, white 4%, transparent) 0 1.5px, transparent 1.5px 88px),
+      radial-gradient(90% 58% at 50% -10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 68%),
+      radial-gradient(70% 42% at 50% 100%, color-mix(in srgb, var(--secondary) 36%, transparent), transparent 70%),
+      linear-gradient(180deg, color-mix(in srgb, var(--background) 76%, var(--accent) 24%) 0%, color-mix(in srgb, var(--background) 90%, var(--secondary) 10%) 45%, color-mix(in srgb, var(--background) 82%, black 18%) 100%);
+  }
+
+  .ocean-surface-bg {
+    background:
+      radial-gradient(92% 54% at 50% -6%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
+      radial-gradient(48% 24% at 50% 0%, color-mix(in srgb, white 10%, transparent), transparent 82%),
+      linear-gradient(180deg, color-mix(in srgb, var(--background) 72%, var(--accent) 28%) 0%, color-mix(in srgb, var(--background) 86%, var(--secondary) 14%) 100%);
+  }
+
+  .ocean-caustics {
+    background:
+      radial-gradient(120% 48% at 50% -16%, color-mix(in srgb, var(--accent) 18%, transparent) 0 20%, transparent 56%),
+      repeating-radial-gradient(ellipse at 50% -26%, color-mix(in srgb, white 8%, transparent) 0 3px, transparent 3px 96px),
+      radial-gradient(90% 30% at 50% 2%, color-mix(in srgb, white 10%, transparent) 0 10%, transparent 50%);
+    background-size: 100% 100%, 220% 150%, 100% 100%;
+    animation: oceanDrift 12s ease-in-out infinite;
+  }
+
+  .ocean-current {
+    background-image:
+      repeating-radial-gradient(ellipse at 50% -30%, color-mix(in srgb, white 8%, transparent) 0 2px, transparent 2px 72px),
+      repeating-linear-gradient(104deg, color-mix(in srgb, var(--accent) 7%, transparent) 0 2px, transparent 2px 24px),
+      linear-gradient(180deg, transparent 0%, color-mix(in srgb, var(--secondary) 20%, transparent) 52%, transparent 100%);
+    background-size: 210% 150%, 200% 100%, 100% 100%;
+    animation: waveRoll 20s linear infinite;
+  }
+
+  .data-text {
+    font-family: Hack-ZeroSlash, Hack, 'Fira Mono', Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

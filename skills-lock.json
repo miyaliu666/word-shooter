@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "command-line-chic": {
+      "source": "freeCodeCamp/fCC-AI-Marketplace",
+      "sourceType": "github",
+      "skillPath": "skills/command-line-chic/SKILL.md",
+      "computedHash": "552e347bbd61ee72282884c8631530cadcdde5ed6e275a96d80aa7b99ee833d7"
+    }
+  }
+}
