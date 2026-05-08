@@ -14,7 +14,7 @@ pnpm install
 pnpm dev
 ```
 
-Open: `http://localhost:8000`
+Open `http://localhost:8000`
 
 ## Project Structure
 
